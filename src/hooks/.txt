@@ -1,0 +1,13 @@
+logic -- 
+
+green --> yellow 
+yellow --> red 
+red --> green 
+
+red -- 4sec 
+yellow -- 1sec 
+green -- 3sec 
+
+looping ---- contin....
+
+2 state -- current and next light 
